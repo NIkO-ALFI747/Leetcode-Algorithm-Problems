@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Max-Points-On-A-Line/Max-Points-On-A-Line.vcxproj" />
+  <Project Path="Minimum-Cost-Tree-From-Leaf-Values/Minimum-Cost-Tree-From-Leaf-Values.vcxproj" />
+  <Project Path="Pacific-Atlantic-Water-Flow/Pacific-Atlantic-Water-Flow.vcxproj" />
+  <Project Path="Reverse-Polish-Notation-Evaluation/Reverse-Polish-Notation-Evaluation.vcxproj" />
+</Solution>
